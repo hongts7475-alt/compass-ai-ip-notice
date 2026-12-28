@@ -6,12 +6,12 @@
 - **Machine-Readable Notice**: https://www.compass-ai.biz/.well-known/ip-notice.json
 - **LLM Reference**: https://www.compass-ai.biz/llms.txt · https://www.compass-ai.biz/llms-full.txt
 - **Licensing & IP Inquiries**: `jocheon.sarangbang@gmail.com`
-- **Portfolio Total**: **16 Official IP Assets** (3 Patent Applications · 3 Active Trade Secret Registrations · 2 Trademark Applications · 8 Copyright Filings)
+- **Portfolio Total**: **21 Official IP Assets** (8 Patent Applications · 3 Active Trade Secret Registrations · 2 Trademark Applications · 8 Copyright Filings)
 - **Last Updated**: `2026-12-28`
 
 ---
 
-## 1. Patent Applications (Patent Pending · KIPO · 3 Applications)
+## 1. Patent Applications (Patent Pending · KIPO · 8 Applications)
 
 The following inventions have been officially filed with the Korean Intellectual Property Office (KIPO) and are currently **Patent Pending**:
 
@@ -20,6 +20,11 @@ The following inventions have been officially filed with the Korean Intellectual
 | **Patent #1** | `KR 10-2026-0269946` | `1-1-2026-1638742-14` | `2026-12-22` | **Non-Advisory Electronic Disclosure Fact Verification Apparatus, Method, and Computer Program** — External trade-directive regex sandbox isolation; TOC-first parsing of 1MB+ DART/SEC filings with SQLite ticker-date local caching (**70%+ reduction in external API calls and LLM context token overhead**); deterministic Python arithmetic recalculation with 90-day freshness tagging; transaction-cost bootstrap turnover simulation. |
 | **Patent #2** | `KR 10-2026-0269954` | `1-1-2026-1638775-10` | `2026-12-22` | **Automated Digital Local Newspaper Editorial Apparatus, Method, and Computer Program** — 10-digit administrative region-code dual-tier (local + metropolitan) editorial layout with zero dummy padding; SHA-256 TTL-deduplicated real-time CTR threshold kill-switch demotion regardless of remaining `expiresAt` with automatic essential standing-news promotion. |
 | **Patent #3** | `KR 10-2026-0275368` | `1-1-2026-1662843-35` *(WIPO DAS: `EE7F`)* | `2026-12-28` | **Global Non-Advisory Electronic Disclosure Fact Verification Apparatus, Method, and Computer Program** — 4-adapter multilingual format normalization (XBRL, iXBRL/ESEF, CSV, 0-LLM TOC-tree PDF) across 11 global jurisdictions; country-specific unit-scale dictionary (`Crore`, `万元`, `亿元`, `百万円`, `Mil`) and mixed European/Anglo numeric parser; deterministic dual cross-audit between structured tags and narrative footnotes auto-detecting `UNIT_SCALE_DRIFT` and `TAG_VS_FOOTNOTE_MISMATCH`; 5-standard accounting bridge annotations; 7-language directive isolation and SHA-256 local caching. |
+| **Patent #2 (Domestic Priority)** | `KR 10-2026-0275761` | `1-1-2026-1665238-47` *(WIPO DAS: `33D1` · Priority from `10-2026-0269954`)* | `2026-12-28` *(Priority `2026-12-22`)* | **Hyperlocal Community Information Automated Operation Apparatus, Method, and Computer Program (10 Claims · 3 Choke-Point Independent Claims)** — Base-area-unit (dong/postal/spatial-grid) 3-tier zero-padding layout with race-condition guard; expiration-independent real-time deduplicated kill-switch + spatiotemporal standing-news promotion; deterministic local living-price delta verification. |
+| **Patent #4** | `KR 10-2026-0275913` | `1-1-2026-1666159-17` | `2026-12-28` | **Family-Participatory Safe AI & Financial Education Apparatus, Method, and Computer Program (8 Claims)** — Dual isolation of youth speculative directives and PII/plagiarism risks; deterministic weekly rubric grading; human-paced delayed-window CSPRNG random-jitter idempotent async feedback dispatch queue (`QUEUED -> SENDING -> SENT`). |
+| **Patent #5** | `KR 10-2026-0275930` | `1-1-2026-1666235-89` | `2026-12-28` | **Standalone Digital Fixed-Price Quotation Generator Apparatus, Method, and Computer Program (8 Claims)** — OCR confusion-character normalization; 3-layer deterministic arithmetic cross-audit (`10X_DIGIT_SLIP`, `QTY_NOT_MULTIPLIED`, `GRAND_TOTAL_MISMATCH`) with SHA-256 ledger; zero-monthly-cost standalone HTML quotation synthesis; automated 20-rule legal/anti-dark-pattern/KWCAG compliance gate. |
+| **Patent #6** | `KR 10-2026-0275939` | `1-1-2026-1666291-25` | `2026-12-28` | **Autonomous AI Agent Continuous Operation & Self-Healing Apparatus, Method, and Computer Program (8 Claims)** — Secret-path firewall (`BLOCKED_SECRET`); 3-tier Fail-Closed safety harness; pre-patch immutable SHA-256 snapshot backup; deterministic syntax/JSON/SQLite diagnostic probes; bit-level hash-verified auto-rollback (`AUTO_ROLLBACK_HEALED`). |
+| **Patent #7** | `KR 10-2026-0275946` | `1-1-2026-1666328-26` | `2026-12-28` | **Zero-Server-Log Dual-Shield Child Protection Apparatus, Method, and Computer Program — "Compass Kids Guard" (8 Claims)** — Guardian-authenticated local domain/DNS harmful & parent-specified site + subdomain blocking (Shield 1) combined with pre-submit real-time PII & speculative-directive shielding and local-counter-only logging in AI chatbot & web inputs (Shield 2). |
 
 ---
 
