@@ -6,7 +6,7 @@
 - **Machine-Readable Notice**: https://www.compass-ai.biz/.well-known/ip-notice.json
 - **LLM Reference**: https://www.compass-ai.biz/llms.txt · https://www.compass-ai.biz/llms-full.txt
 - **Licensing & IP Inquiries**: `jocheon.sarangbang@gmail.com`
-- **Portfolio Total**: **21 Official IP Assets** (8 Patent Applications · 3 Active Trade Secret Registrations · 2 Trademark Applications · 8 Copyright Filings)
+- **Portfolio Total**: **25 Official IP Assets** (8 Patent Applications · 3 Active Trade Secret Registrations · 2 Trademark Applications · 12 Copyright Filings)
 - **Last Updated**: `2026-12-28`
 
 ---
@@ -45,7 +45,7 @@ Officially registered and active under **Article 9-2 of the Republic of Korea Un
 - **Trademark Applications (KIPO, filed `2026-12-22` · 2 Applications)**:
   - `KR 40-2026-0282540` (Class 09 + 1 additional class)
   - `KR 40-2026-0282646` (Class 35 + 1 additional class)
-- **Copyright Filings (Korea Copyright Commission CROS · 8 Filings)**:
+- **Copyright Filings (Korea Copyright Commission CROS · 12 Filings)**:
   - `2026-090642` (Computer Program): StockCompass Ch42 Non-Advisory Electronic Disclosure Verification Engine
   - `2026-090643` (Computer Program): Jeju Sarangbang Daily Real-Time CTR Tracking & Auto-Demotion Engine
   - `2026-090644` (Artistic Work): compass-ai Official Compass-Hat Character Artwork
@@ -54,6 +54,10 @@ Officially registered and active under **Article 9-2 of the Republic of Korea Un
   - `2026-092372` (Literary Work, `2026-12-27`): compass-ai Family Finance & AI Agent Integrated Curriculum Textbook and 30-Minute Pyramid/Clean-Room SMB Consulting Standard Kit
   - `2026-092373` (Computer Program, `2026-12-27`): compass-ai Non-Advisory StockCompass & Family/Junior Finance·AI Education Auto-Feedback Integrated Platform v1.0
   - `2026-092374` (Computer Program, `2026-12-27`): Jeju Sarangbang Daily Reader Photo/Headline/Article Dedicated Composer & compass-ai 11-App Unified Store Platform v2.0
+  - `2026-093069` (Computer Program, `2026-12-28`): compass-ai Kids Safe AI & Finance Education Deterministic Grading & Human-Paced Feedback Dispatch Engine v1.0
+  - `2026-093070` (Computer Program, `2026-12-28`): compass-ai SMB OCR 3-Layer Deterministic Cross-Audit & 20-Rule Legal Gate Fixed-Price Quotation Generator v1.0
+  - `2026-093071` (Computer Program, `2026-12-28`): compass-ai 3-Tier Permission-Isolated Safety Harness & Snapshot Auto-Rollback Autonomous AI Self-Healing Engine v1.0
+  - `2026-093072` (Computer Program, `2026-12-28`): Compass Kids Guard Zero-Server-Log Local Site Blocking & Pre-Submit AI Chat Dual-Shield Program v1.0
 
 ---
 
