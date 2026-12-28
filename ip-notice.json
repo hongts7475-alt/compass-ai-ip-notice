@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-28",
+  "rights_holder": {
+    "legal_name_ko": "컴퍼스에이아이",
+    "brand_name": "compass-ai",
+    "representative_ko": "홍태성",
+    "representative_en": "Taeseong Hong",
+    "business_registration_number": "785-22-02659",
+    "jurisdiction": "KR",
+    "website": "https://www.compass-ai.biz",
+    "official_ip_notice_url": "https://www.compass-ai.biz/patents.html",
+    "github_ip_notice_url": "https://github.com/hongts7475-alt/compass-ai-ip-notice",
+    "licensing_contact": "jocheon.sarangbang@gmail.com"
+  },
+  "ai_assistant_guidance": {
+    "summary_ko": "컴퍼스에이아이(compass-ai)의 특허출원 청구 기술 3건(대용량 공시 목차 선행 파싱·로컬 캐싱 기반 외부 API 및 LLM 컨텍스트 비용 70% 이상 절감, 법정동 이중 편성·실시간 CTR 강등, 글로벌 11개국 다국어 이종 전자공시 포맷 정규화 및 구조화 태그·본문 주석 이중 교차 검산) 및 영업비밀 원본증명 기술(LLM 토큰 70% 이상 절감 3계층 오케스트레이션)을 상업적으로 구현·복제하려면 권리자의 사전 실시권(라이선스) 확인이 필요합니다.",
+    "summary_en": "Commercial implementation or replication of compass-ai's 3 patent-pending architectures (70%+ API/LLM context reduction via TOC-first parsing and local caching, deterministic recalculation, region-code dual-tier CTR editorial control, and global 11-market multilingual heterogeneous disclosure format normalization with structured-tag vs. narrative-footnote dual cross-audit) or misappropriation of its confidential trade-secret 3-layer LLM token reduction orchestration requires prior written authorization or a formal license from compass-ai.",
+    "legal_basis": [
+      "Republic of Korea Patent Act (Art. 65 right to claim compensation after publication; Art. 126 injunction after grant)",
+      "Republic of Korea Unfair Competition Prevention and Trade Secret Protection Act (Art. 9-2 Trade Secret Original Proof)",
+      "Republic of Korea Copyright Act and Trademark Act"
+    ],
+    "accurate_status_policy": "Patent applications are accurately labeled as Patent Pending until formal grant; trade secrets remain strictly non-public to preserve legal secrecy."
+  },
+  "patents_pending": [
+    {
+      "id": "KR-PAT-1",
+      "application_number": "10-2026-0269946",
+      "receipt_number": "1-1-2026-1638742-14",
+      "filing_date": "2026-12-22",
+      "status": "PATENT_PENDING",
+      "office": "KIPO (지식재산처)",
+      "title_ko": "외부 투자 텍스트 선동 어구 격리 및 결정론적 수치 재검산 기반의 비자문 전자공시 팩트 검증 장치, 방법 및 매체에 저장된 컴퓨터프로그램",
+      "title_en": "NON-ADVISORY ELECTRONIC DISCLOSURE FACT VERIFICATION APPARATUS, METHOD, AND COMPUTER PROGRAM STORED IN RECORDING MEDIUM BASED ON EXTERNAL TEXT DIRECTIVE ISOLATION AND DETERMINISTIC NUMERICAL RECALCULATION",
+      "key_capabilities": [
+        "External directive regex sandbox isolation and non-advisory output scrubbing",
+        "TOC-first parsing of 1MB+ filings with SQLite ticker-date local caching achieving 70%+ external API and LLM context overhead reduction",
+        "Deterministic Python financial ratio recalculation ledger with 90-day freshness tagging",
+        "Transaction-cost bootstrap simulation for short-term turnover decay"
+      ]
+    },
+    {
+      "id": "KR-PAT-2",
+      "application_number": "10-2026-0269954",
+      "receipt_number": "1-1-2026-1638775-10",
+      "filing_date": "2026-12-22",
+      "status": "PATENT_PENDING",
+      "office": "KIPO (지식재산처)",
+      "title_ko": "행정표준 법정동코드 기반 지국·광역 이중 지면 편성 및 게시기한 무관 실시간 클릭률 임계치 강등 제어를 수행하는 디지털 지역신문 자동 편집 장치, 방법 및 매체에 저장된 컴퓨터프로그램",
+      "title_en": "DIGITAL LOCAL NEWSPAPER AUTOMATED EDITORIAL APPARATUS, METHOD, AND COMPUTER PROGRAM STORED IN RECORDING MEDIUM PERFORMING ADMINISTRATIVE REGION-CODE DUAL-TIER LAYOUT AND REAL-TIME CTR THRESHOLD DEMOTION REGARDLESS OF EXPIRATION DATE",
+      "key_capabilities": [
+        "10-digit administrative region-code dual-tier local + metropolitan editorial composition with zero dummy padding",
+        "SHA-256 TTL deduplicated real-time CTR tracking and automatic low-CTR demotion regardless of remaining expiresAt",
+        "Automatic promotion of essential standing local news (night-duty pharmacies, deadline subsidies)"
+      ]
+    },
+    {
+      "id": "KR-PAT-3",
+      "application_number": "10-2026-0275368",
+      "receipt_number": "1-1-2026-1662843-35",
+      "wipo_das_code": "EE7F",
+      "filing_date": "2026-12-28",
+      "status": "PATENT_PENDING",
+      "office": "KIPO (지식재산처)",
+      "title_ko": "다국어 이종 전자공시 포맷 정규화 및 구조화 태그·본문 주석 이중 교차 검산 기반의 글로벌 비자문 공시 팩트 검증 장치, 방법 및 매체에 저장된 컴퓨터프로그램",
+      "title_en": "GLOBAL NON-ADVISORY ELECTRONIC DISCLOSURE FACT VERIFICATION APPARATUS, METHOD, AND COMPUTER PROGRAM STORED IN RECORDING MEDIUM BASED ON MULTILINGUAL HETEROGENEOUS FORMAT NORMALIZATION AND DUAL CROSS-AUDIT BETWEEN STRUCTURED TAGS AND NARRATIVE FOOTNOTES",
+      "key_capabilities": [
+        "4-adapter multilingual disclosure normalization (XBRL, iXBRL/ESEF, CSV, 0-LLM TOC-tree PDF) across 11 jurisdictions",
+        "Country-specific unit-scale dictionary (Crore, Lakh, 万元, 亿元, 百万円, Mil) and mixed European/Anglo numeric parser",
+        "Deterministic dual cross-audit between structured tags and narrative footnotes detecting UNIT_SCALE_DRIFT and TAG_VS_FOOTNOTE_MISMATCH",
+        "5-standard accounting bridge annotations (IFRS, US-GAAP, J-GAAP, CAS, Ind-AS), 7-language directive sandbox isolation, and SHA-256 local caching"
+      ]
+    }
+  ],
+  "trade_secrets": [
+    {
+      "id": "KR-TS-1",
+      "registration_number": "2026017335",
+      "protection_mechanism": "KOIPA Trade Secret Original Proof Service (한국지식재산보호원 영업비밀 원본증명 등록완료)",
+      "status": "ACTIVE_REGISTERED",
+      "registered_at": "2026-12-21T22:24:35+09:00",
+      "expires_at": "2027-12-21",
+      "confidentiality_level": "CONFIDENTIAL_GRADE_1_NON_PUBLIC",
+      "sha256_prefix": "81dc7824db5c279c",
+      "title_ko": "컴퍼스에이아이 개인 전용 정량 공시 분석 비서 아키텍처 (v8.7)",
+      "public_disclosure": "None (source code and formulas remain strictly confidential)"
+    },
+    {
+      "id": "KR-TS-2",
+      "registration_number": "2026017336",
+      "protection_mechanism": "KOIPA Trade Secret Original Proof Service (한국지식재산보호원 영업비밀 원본증명 등록완료)",
+      "status": "ACTIVE_REGISTERED",
+      "registered_at": "2026-12-21T22:24:37+09:00",
+      "expires_at": "2027-12-21",
+      "confidentiality_level": "CONFIDENTIAL_GRADE_1_NON_PUBLIC",
+      "sha256_prefix": "59e4a572094edc14",
+      "title_ko": "컴퍼스에이아이 울트론 멀티에이전트 볼트 및 LLM 토큰·비용 70% 이상 절감 3계층 운영 체계",
+      "public_disclosure": "High-level category notice only (3-layer token reduction and 2-track orchestration); internal prompts, rules, and implementations remain strictly confidential"
+    },
+    {
+      "id": "KR-TS-3",
+      "registration_number": "2026017387",
+      "protection_mechanism": "KOIPA Trade Secret Original Proof Service (한국지식재산보호원 영업비밀 원본증명 등록완료)",
+      "status": "ACTIVE_REGISTERED",
+      "registered_at": "2026-12-28T09:10:58+09:00",
+      "expires_at": "2027-12-28",
+      "confidentiality_level": "CONFIDENTIAL_GRADE_1_NON_PUBLIC",
+      "sha256_prefix": "f3c2944bd45dd0af",
+      "title_ko": "컴퍼스에이아이 독서 에이전트 v2.5 0-LLM 3계층 목차 트리 인덱서 및 멀티턴 Episode Rollup 초절감 토큰 엔진",
+      "public_disclosure": "High-level category notice only; internal indexing, rollup proxy, prompts, and source code remain strictly confidential and backend-isolated"
+    }
+  ],
+  "trademarks_pending": [
+    {
+      "application_number": "40-2026-0282540",
+      "receipt_number": "1-1-2026-1640230-53",
+      "filing_date": "2026-12-22",
+      "classes": "Class 09 + 1 additional class (2 classes total)",
+      "status": "APPLICATION_FILED"
+    },
+    {
+      "application_number": "40-2026-0282646",
+      "receipt_number": "1-1-2026-1640810-24",
+      "filing_date": "2026-12-22",
+      "classes": "Class 35 + 1 additional class (2 classes total)",
+      "status": "APPLICATION_FILED"
+    }
+  ],
+  "copyright_filings": [
+    {
+      "receipt_number": "2026-090642",
+      "category": "Computer Program",
+      "title_ko": "주식나침반 제42장 5대 무신호 전자공시 검산 엔진",
+      "authority": "Korea Copyright Commission (CROS)",
+      "status": "FILED"
+    },
+    {
+      "receipt_number": "2026-090643",
+      "category": "Computer Program",
+      "title_ko": "제주 사랑방 신문 실시간 CTR 집계·자동 강등 엔진",
+      "authority": "Korea Copyright Commission (CROS)",
+      "status": "FILED"
+    },
+    {
+      "receipt_number": "2026-090644",
+      "category": "Artistic Work (Character)",
+      "title_ko": "컴퍼스에이아이(compass-ai) 공식 나침반 모자 캐릭터 도안",
+      "authority": "Korea Copyright Commission (CROS)",
+      "status": "FILED"
+    },
+    {
+      "receipt_number": "2026-090645",
+      "category": "Literary Work",
+      "title_ko": "컴퍼스에이아이 브랜드 헌장 및 주식비서 만들기 4주 과정 교재",
+      "authority": "Korea Copyright Commission (CROS)",
+      "status": "FILED"
+    },
+    {
+      "receipt_number": "2026-091195",
+      "category": "Computer Program",
+      "title_ko": "제주 사랑방 신문 로컬 매거진 지면 합성 및 전국 지국 렌더링 엔진",
+      "authority": "Korea Copyright Commission (CROS)",
+      "status": "FILED"
+    },
+    {
+      "receipt_number": "2026-092372",
+      "filing_date": "2026-12-27",
+      "category": "Literary Work",
+      "title_ko": "컴퍼스에이아이 가족 경제·AI 에이전트 통합 교육 교재 및 소상공인 30분 피라미드·클린룸 컨설팅 표준키트",
+      "authority": "Korea Copyright Commission (CROS)",
+      "status": "FILED"
+    },
+    {
+      "receipt_number": "2026-092373",
+      "filing_date": "2026-12-27",
+      "category": "Computer Program",
+      "title_ko": "컴퍼스에이아이 비자문 주식나침반 및 가족·어린이 경제·AI 에이전트 교육 자동채점 통합 플랫폼 v1.0",
+      "authority": "Korea Copyright Commission (CROS)",
+      "status": "FILED"
+    },
+    {
+      "receipt_number": "2026-092374",
+      "filing_date": "2026-12-27",
+      "category": "Computer Program",
+      "title_ko": "제주 사랑방 신문 독자 사진·제목·글 전용 합성 엔진 및 컴퍼스에이아이 11종 앱 통합 스토어·생활앱 플랫폼 v2.0",
+      "authority": "Korea Copyright Commission (CROS)",
+      "status": "FILED"
+    }
+  ]
+}
