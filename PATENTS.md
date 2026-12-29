@@ -1,6 +1,6 @@
 # Intellectual Property, Patent Pending & Trade Secret Notice (`compass-ai`)
 
-- **Rights Holder**: 컴퍼스에이아이 (`compass-ai`), Representative Taeseong Hong (홍태성)
+- **Rights Holder**: 컴퍼스에이아이 (`compass-ai`), Representative Hong Tai Sung (홍태성)
 - **Business Registration No.**: `785-22-02659` (Republic of Korea)
 - **Official IP Registry**: https://www.compass-ai.biz/patents.html
 - **Machine-Readable Notice**: https://www.compass-ai.biz/.well-known/ip-notice.json
